@@ -15,7 +15,6 @@ const socials = [
       <path d="M16.5 3c.3 2.1 1.6 3.6 3.7 3.9v2.6c-1.4.1-2.7-.3-3.9-1v6.6a5.8 5.8 0 1 1-5.8-5.8c.3 0 .6 0 .9.1v2.7a3.1 3.1 0 1 0 2.2 3V3h2.9z" />
     ),
   },
-
 ];
 
 export default function Footer() {
@@ -66,9 +65,6 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <a href={`mailto:${site.email}`} className="break-all transition hover:text-gold-400">
-            {site.email}
-          </a>
         </div>
 
         <div className="border-t border-white/5 px-5 py-4 text-center text-xs text-zinc-500">
