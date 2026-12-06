@@ -15,7 +15,7 @@ export default function Hero() {
             New single · {featured.date}
           </p>
 
-          <h1 className="mt-5 font-display text-5xl font-bold leading-[0.95] tracking-tight text-white sm:text-6xl lg:text-7xl">
+          <h1 className="mt-5 font-display text-4xl font-bold leading-[0.95] tracking-tight text-white sm:text-6xl lg:text-7xl">
             <span className="block text-gradient">{site.name}</span>
           </h1>
 

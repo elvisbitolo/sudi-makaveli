@@ -76,7 +76,7 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <a href={`mailto:${site.email}`} className="transition hover:text-gold-400">
+          <a href={`mailto:${site.email}`} className="break-all transition hover:text-gold-400">
             {site.email}
           </a>
         </div>

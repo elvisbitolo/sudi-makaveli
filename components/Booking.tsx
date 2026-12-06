@@ -62,7 +62,7 @@ export default function Booking() {
               <div className="space-y-4">
                 <a
                   href={`mailto:${site.email}`}
-                  className="flex items-center gap-3 text-zinc-200 transition hover:text-gold-400"
+                  className="flex items-center gap-3 break-all text-zinc-200 transition hover:text-gold-400"
                 >
                   <span className="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-gold-400">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
