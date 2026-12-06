@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { site } from "@/lib/site";
 
-const title = `${site.name} — ${site.tagline}`;
+const title = `${site.name} (Sudi Makaveli) — ${site.tagline}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -16,6 +16,10 @@ export const metadata: Metadata = {
   creator: site.name,
   category: "music",
   keywords: [
+    "Sudi Makaveli",
+    "sudi makaveli",
+    "Sudi Makaveli music",
+    "Sudi Makaveli songs",
     "SuDiMaKaVeLi",
     "SU DI",
     "Kenyan gospel",

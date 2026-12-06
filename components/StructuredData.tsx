@@ -5,7 +5,7 @@ export default function StructuredData() {
     "@context": "https://schema.org",
     "@type": "MusicGroup",
     name: site.name,
-    alternateName: site.shortName,
+    alternateName: ["Sudi Makaveli", site.shortName],
     description: site.description,
     url: site.url,
     image: `${site.url}/og.png`,

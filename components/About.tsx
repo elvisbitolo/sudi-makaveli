@@ -63,10 +63,10 @@ export default function About() {
 
             <div className="mt-6 space-y-4 leading-relaxed text-zinc-300">
               <p>
-                {site.name} is a Nairobi-based Kenyan gospel and hip-hop artist
-                whose sound brings together urban influence and a message of
-                faith. His creative identity is captured in three words:
-                Gospel. Ghetto. Grace.
+                {site.name}, also known as Sudi Makaveli, is a Nairobi-based
+                Kenyan gospel and hip-hop artist whose sound brings together
+                urban influence and a message of faith. His creative identity is
+                captured in three words: Gospel. Ghetto. Grace.
               </p>
               <p>
                 The music moves across different expressions of that identity.
