@@ -6,7 +6,6 @@ import { site } from "@/lib/site";
 const links = [
   { href: "#music", label: "Music" },
   { href: "#about", label: "About" },
-  { href: "#booking", label: "Booking" },
 ];
 
 export default function Navbar() {
