@@ -15,17 +15,7 @@ const socials = [
       <path d="M16.5 3c.3 2.1 1.6 3.6 3.7 3.9v2.6c-1.4.1-2.7-.3-3.9-1v6.6a5.8 5.8 0 1 1-5.8-5.8c.3 0 .6 0 .9.1v2.7a3.1 3.1 0 1 0 2.2 3V3h2.9z" />
     ),
   },
-  {
-    href: site.links.instagram,
-    label: "Instagram",
-    icon: (
-      <>
-        <rect x="3" y="3" width="18" height="18" rx="5" />
-        <circle cx="12" cy="12" r="4" />
-        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-      </>
-    ),
-  },
+
 ];
 
 export default function Footer() {
