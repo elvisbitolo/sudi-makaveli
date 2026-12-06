@@ -10,7 +10,6 @@ export const site = {
   links: {
     youtube: "https://www.youtube.com/channel/UC7WuWVr_P6y3JGW2rQkFrcg",
     tiktok: "https://www.tiktok.com/@sudi_makaveli",
-    instagram: "https://www.instagram.com/",
   },
 };
 
