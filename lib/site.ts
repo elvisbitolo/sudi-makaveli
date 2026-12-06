@@ -5,7 +5,6 @@ export const site = {
   url: "https://sudi-makaveli.vercel.app",
   description:
     "Sudi Makaveli (SuDiMaKaVeLi) is a Kenyan gospel & hip-hop artist turning street stories into praise.",
-  email: "booking@sudimakaveli.com",
   location: "Nairobi, Kenya",
   genre: "Gospel • Hip-Hop • Urban",
   links: {
