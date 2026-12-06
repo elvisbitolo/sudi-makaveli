@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { featured, site, thumb, watchUrl } from "@/lib/site";
+import { featured, site, thumb, videos, watchUrl } from "@/lib/site";
 
 export default function Hero() {
   return (
@@ -53,7 +53,9 @@ export default function Hero() {
           <dl className="mt-12 grid max-w-md grid-cols-3 gap-4 border-t border-white/10 pt-6">
             <div>
               <dt className="text-xs uppercase tracking-widest text-zinc-500">Releases</dt>
-              <dd className="mt-1 font-display text-2xl font-semibold text-white">4</dd>
+              <dd className="mt-1 font-display text-2xl font-semibold text-white">
+                {videos.length}
+              </dd>
             </div>
             <div>
               <dt className="text-xs uppercase tracking-widest text-zinc-500">Genre</dt>

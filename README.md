@@ -6,10 +6,13 @@ A fast, modern one-page website for Kenyan gospel & hip-hop artist
 **SuDiMaKaVeLi** (@sudi_makaveli). Built to showcase his music, tell his story,
 and make it easy to book him.
 
-> Live catalogue: [Ghetto Gospel](https://www.youtube.com/watch?v=XKOY3UIZDKY) ·
+> Latest: [Siwachochi feat. Mr. Whosaid](https://www.youtube.com/watch?v=eus9fICjDvg) ·
+> [Ghetto Gospel](https://www.youtube.com/watch?v=XKOY3UIZDKY) ·
 > [Kijana Ya God](https://www.youtube.com/watch?v=IzXnS-5sob8) ·
 > [Sweet Sana feat. Biggy](https://www.youtube.com/watch?v=EpMPHAzR-hI) ·
 > [In Christ Alone](https://www.youtube.com/watch?v=TvYeZ_10J_8)
+>
+> The full catalogue (8 releases) is managed in [`lib/site.ts`](lib/site.ts).
 
 ---
 

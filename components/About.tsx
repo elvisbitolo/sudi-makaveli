@@ -4,7 +4,7 @@ import { featured, site, thumb } from "@/lib/site";
 const facts = [
   { label: "Genre", value: site.genre },
   { label: "Based in", value: site.location },
-  { label: "Featured collaboration", value: "Sweet Sana feat. Biggy" },
+  { label: "Collaborations", value: "Mr. Whosaid, Biggy, LPC BigKING, MABLETY" },
   { label: "Featured release", value: featured.title },
 ];
 
@@ -73,9 +73,13 @@ export default function About() {
                 <span className="text-white"> Ghetto Gospel</span> brings the
                 central theme into focus, while
                 <span className="text-white"> Kijana Ya God</span> speaks to
-                identity and belonging. <span className="text-white">Sweet Sana</span>,
-                featuring Biggy, adds a collaborative dimension, while
-                <span className="text-white"> In Christ Alone</span> points
+                identity and belonging. The newest single,{" "}
+                <span className="text-white">Siwachochi</span>, with Mr.
+                Whosaid, and{" "}
+                <span className="text-white">Light or Darkness</span>, with LPC
+                BigKING, add a defiant, collaborative edge, while{" "}
+                <span className="text-white">Sweet Sana</span> featuring Biggy
+                and <span className="text-white"> In Christ Alone</span> point
                 toward worship and the foundation of faith.
               </p>
               <p>
