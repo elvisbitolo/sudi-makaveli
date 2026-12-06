@@ -80,6 +80,18 @@ export default function Footer() {
             {site.email}
           </a>
         </div>
+
+        <div className="border-t border-white/5 px-5 py-4 text-center text-xs text-zinc-500">
+          Designed &amp; Developed by{" "}
+          <a
+            href="https://elvis-bitolo.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-rose-500 underline decoration-rose-500/40 underline-offset-4 transition-colors hover:text-rose-400 hover:decoration-rose-400"
+          >
+            Elvis Bitolo
+          </a>
+        </div>
       </div>
     </footer>
   );
