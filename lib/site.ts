@@ -2,6 +2,7 @@ export const site = {
   name: "SuDiMaKaVeLi",
   shortName: "SU DI",
   tagline: "Gospel. Ghetto. Grace.",
+  url: "https://sudi-makaveli.vercel.app",
   description:
     "Kenyan gospel & hip-hop artist turning street stories into praise.",
   email: "booking@sudimakaveli.com",
